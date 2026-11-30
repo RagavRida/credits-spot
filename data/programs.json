@@ -1,5 +1,5 @@
 {
-  "refreshedAt": "2026-11-29T11:12:16.261Z",
+  "refreshedAt": "2026-11-30T12:35:48.370Z",
   "errors": [
     {
       "id": "zoho-startups",
@@ -26,11 +26,11 @@
       "error": "HTTP 429: {\"success\":false,\"error\":\"Rate limit exceeded. Consumed (req/min): 16, Remaining (req/min): 0. Upgrade your plan at https://www.firecrawl.dev/app/t/55819d53-2b8a-4d8d-b835-ce2b87b8dccd/settings?tab=bi"
     },
     {
-      "id": "sisfs",
+      "id": "startup-india-partnered",
       "error": "HTTP 429: {\"success\":false,\"error\":\"Rate limit exceeded. Consumed (req/min): 17, Remaining (req/min): 0. Upgrade your plan at https://www.firecrawl.dev/app/t/55819d53-2b8a-4d8d-b835-ce2b87b8dccd/settings?tab=bi"
     },
     {
-      "id": "startup-india-partnered",
+      "id": "sisfs",
       "error": "HTTP 429: {\"success\":false,\"error\":\"Rate limit exceeded. Consumed (req/min): 18, Remaining (req/min): 0. Upgrade your plan at https://www.firecrawl.dev/app/t/55819d53-2b8a-4d8d-b835-ce2b87b8dccd/settings?tab=bi"
     },
     {
@@ -46,7 +46,7 @@
       "amount": "Up to $100,000",
       "description": "Cloud credits plus technical support and architecture guidance to build on AWS.",
       "goodFor": "Backend, AI/ML, infra-heavy products",
-      "eligibility": "AI startups may be eligible for additional credits beyond Activate.",
+      "eligibility": "Startups in any stage looking for support and credits, including AI-focused startups.",
       "searchQuery": "AWS Activate credits",
       "officialUrl": "https://aws.amazon.com/activate/",
       "tags": [
@@ -55,9 +55,9 @@
         "infra",
         "AI/ML"
       ],
-      "lastVerified": "2026-11-29T11:12:10.296Z",
+      "lastVerified": "2026-11-30T12:35:35.336Z",
       "verifiedAmount": "Up to $200,000 in AWS Activate Credits",
-      "verifiedNotes": "AWS Activate offers credits and expert support to help startups build and grow."
+      "verifiedNotes": "AWS Activate offers credits and resources to help startups build and scale their business on AWS."
     },
     {
       "id": "google-cloud-startups",
@@ -75,9 +75,9 @@
         "BigQuery",
         "Firebase"
       ],
-      "lastVerified": "2026-11-29T11:12:10.531Z",
-      "verifiedAmount": "Up to $350,000 in credits",
-      "verifiedNotes": "Offers up to $350,000 in Cloud credits, technical support, and resources for early-stage startups.",
+      "lastVerified": "2026-11-30T12:35:36.124Z",
+      "verifiedAmount": "Up to $350,000 in Cloud credits",
+      "verifiedNotes": "Offers cloud credits, technical support, and AI resources to new startups.",
       "eligibility": "For startups with Pre-Seed to Series A funding, founded within the last 3-5 years."
     },
     {
@@ -94,10 +94,10 @@
         "GitHub",
         "OpenAI"
       ],
-      "lastVerified": "2026-11-29T11:12:16.260Z",
-      "verifiedAmount": "up to $150K USD in Startup credits",
-      "verifiedNotes": "Provides startups with access to resources, credits, and guidance to build, test, scale, and sell solutions on Azure.",
-      "eligibility": "Designed for early-stage startups building software products, including AI-powered applications."
+      "lastVerified": "2026-11-30T12:35:44.129Z",
+      "verifiedAmount": "Up to $150K USD in Startup credits",
+      "verifiedNotes": "Offers startups credits, AI tools, and resources to build, scale, and sell solutions.",
+      "eligibility": "Designed for early-stage startups building AI or cloud-based applications."
     },
     {
       "id": "digitalocean-hatch",
@@ -112,10 +112,10 @@
         "DigitalOcean",
         "MVP"
       ],
-      "lastVerified": "2026-11-29T11:12:15.832Z",
-      "verifiedAmount": "Up to $10,000 in DigitalOcean credits",
-      "verifiedNotes": "DigitalOcean Startups provides credits and support for AI-native startups to build and scale their infrastructure.",
-      "eligibility": "AI-native startups with $10M or less in funding; must have a company website."
+      "lastVerified": "2026-11-30T12:35:34.583Z",
+      "verifiedAmount": "12 months of DigitalOcean credits (amount varies)",
+      "verifiedNotes": "DigitalOcean Startups provides cloud credits and support to empower AI-native startups.",
+      "eligibility": "Must have raised $10m or less and create a registered DigitalOcean team account."
     },
     {
       "id": "ovhcloud",
@@ -131,7 +131,7 @@
         "EU",
         "India"
       ],
-      "lastVerified": "2026-11-29T11:12:11.126Z"
+      "lastVerified": "2026-11-30T12:35:42.080Z"
     },
     {
       "id": "github-startups",
@@ -147,10 +147,10 @@
         "CI/CD",
         "security"
       ],
-      "lastVerified": "2026-11-29T11:12:11.775Z",
+      "lastVerified": "2026-11-30T12:35:36.912Z",
       "verifiedAmount": "$10,000 in flexible platform credits",
-      "verifiedNotes": "GitHub for Startups offers $10,000 in credits for eligible early-stage startups to access GitHub's developer tools.",
-      "eligibility": "Startups must be funded (up to Series B) and affiliated with a GitHub partner."
+      "verifiedNotes": "Eligible startups receive $10,000 in credits for GitHub services to help scale their business.",
+      "eligibility": "Must be affiliated with a GitHub partner and have received outside funding up to Series B or earlier."
     },
     {
       "id": "mongodb-startups",
@@ -166,9 +166,9 @@
         "Atlas",
         "AI"
       ],
-      "lastVerified": "2026-11-29T11:12:12.394Z",
+      "lastVerified": "2026-11-30T12:35:38.245Z",
       "verifiedAmount": "Up to $15,000 in MongoDB Atlas credits",
-      "verifiedNotes": "MongoDB for Startups offers support with credits, technical expertise, and dedicated assistance for early-stage software companies.",
+      "verifiedNotes": "MongoDB for Startups offers credits, technical support, and resources tailored to different stages of startup growth.",
       "eligibility": "Startups must be 7 years old or younger and Series B or earlier."
     },
     {
@@ -178,7 +178,7 @@
       "amount": "Up to $50,000",
       "description": "Product analytics, feature flags, and session replay on one platform.",
       "goodFor": "Avoiding Amplitude + LaunchDarkly + surveys stitching",
-      "eligibility": "Companies must be under 2 years old and have raised less than $5m in funding.",
+      "eligibility": "Less than 2 years old and <$5m in funding.",
       "searchQuery": "PostHog startups program",
       "officialUrl": "https://posthog.com/startups",
       "tags": [
@@ -186,9 +186,9 @@
         "feature flags",
         "session replay"
       ],
-      "lastVerified": "2026-11-29T11:12:13.464Z",
+      "lastVerified": "2026-11-30T12:35:44.320Z",
       "verifiedAmount": "$50,000 in PostHog credit",
-      "verifiedNotes": "PostHog offers $50,000 in credits plus $12,000 in partner perks for eligible startups to build their products."
+      "verifiedNotes": "Get $50,000 in credits, exclusive merch, and $12,000 in partner perks."
     },
     {
       "id": "notion-startups",
@@ -204,10 +204,10 @@
         "wiki",
         "AI"
       ],
-      "lastVerified": "2026-11-29T11:12:14.346Z",
+      "lastVerified": "2026-11-30T12:35:39.658Z",
       "verifiedAmount": "Up to $12,000 for 100 employees",
-      "verifiedNotes": "Get Notion free for up to 6 months including AI tools for startups.",
-      "eligibility": "Non-paying Notion customers under 100 employees and affiliated with select startup partners."
+      "verifiedNotes": "6 months free Notion AI for eligible startups, plus exclusive software discounts.",
+      "eligibility": "Non-paying Notion customers with under 100 employees or affiliate partners."
     },
     {
       "id": "freshworks-startups",
@@ -225,7 +225,7 @@
         "sales",
         "India"
       ],
-      "lastVerified": "2026-11-29T11:12:14.349Z"
+      "lastVerified": "2026-11-30T12:35:48.369Z"
     },
     {
       "id": "zoho-startups",
