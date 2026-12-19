@@ -1,5 +1,5 @@
 {
-  "refreshedAt": "2026-12-18T08:58:28.452Z",
+  "refreshedAt": "2026-12-19T08:46:03.131Z",
   "errors": [
     {
       "id": "zoho-startups",
@@ -46,7 +46,7 @@
       "amount": "Up to $100,000",
       "description": "Cloud credits plus technical support and architecture guidance to build on AWS.",
       "goodFor": "Backend, AI/ML, infra-heavy products",
-      "eligibility": "Open to startups at any stage seeking to build and innovate.",
+      "eligibility": "Open to startups at any stage of growth or level of funding.",
       "searchQuery": "AWS Activate credits",
       "officialUrl": "https://aws.amazon.com/activate/",
       "tags": [
@@ -55,9 +55,9 @@
         "infra",
         "AI/ML"
       ],
-      "lastVerified": "2026-12-18T08:58:20.144Z",
+      "lastVerified": "2026-12-19T08:45:56.224Z",
       "verifiedAmount": "Up to $200,000 in AWS Activate Credits",
-      "verifiedNotes": "AWS Activate offers credits and expert support for startups to build and scale their solutions."
+      "verifiedNotes": "Supports startups with technical guidance, mentorship, and credits to offset infrastructure costs."
     },
     {
       "id": "google-cloud-startups",
@@ -75,10 +75,10 @@
         "BigQuery",
         "Firebase"
       ],
-      "lastVerified": "2026-12-18T08:58:19.359Z",
+      "lastVerified": "2026-12-19T08:45:56.184Z",
       "verifiedAmount": "Up to $350,000 in credits",
-      "verifiedNotes": "Offers up to $350,000 in cloud credits, AI models, and technical support for startups.",
-      "eligibility": "For pre-funded builders and new Google Cloud customers in Pre-Seed to Series A stage, founded within the last 3-5 years."
+      "verifiedNotes": "Offers cloud credits and support for startups building digital-native products.",
+      "eligibility": "For startups with Pre-Seed to Series A funding, founded within the last 3-5 years."
     },
     {
       "id": "microsoft-founders-hub",
@@ -94,10 +94,10 @@
         "GitHub",
         "OpenAI"
       ],
-      "lastVerified": "2026-12-18T08:58:28.451Z",
-      "verifiedAmount": "up to $150K USD in Startup credits",
-      "verifiedNotes": "Microsoft for Startups offers credits and resources for startups to build, scale, and sell their products on Azure.",
-      "eligibility": "Early-stage startups building software products, including AI-powered applications."
+      "lastVerified": "2026-12-19T08:45:58.287Z",
+      "verifiedAmount": "Up to $150K USD in Startup credits",
+      "verifiedNotes": "Microsoft for Startups helps founders build, scale, and sell their solutions with access to cloud credits, AI tools, and expert guidance.",
+      "eligibility": "Designed for early-stage startups building software products, including AI-powered and cloud-based applications."
     },
     {
       "id": "digitalocean-hatch",
@@ -112,10 +112,10 @@
         "DigitalOcean",
         "MVP"
       ],
-      "lastVerified": "2026-12-18T08:58:19.059Z",
-      "verifiedAmount": "12 months of DigitalOcean credits (amount varies)",
-      "verifiedNotes": "DigitalOcean Startups offers credits and resources to help AI-focused startups build and scale their infrastructure.",
-      "eligibility": "Must be an AI-native startup with less than $10m raised."
+      "lastVerified": "2026-12-19T08:45:59.632Z",
+      "verifiedAmount": "Up to $10,000 in credits",
+      "verifiedNotes": "DigitalOcean Startups provides credits and resources to help startups scale their AI applications over 12 months.",
+      "eligibility": "Must have raised $10m or less and have a registered company email."
     },
     {
       "id": "ovhcloud",
@@ -131,7 +131,7 @@
         "EU",
         "India"
       ],
-      "lastVerified": "2026-12-18T08:58:20.084Z"
+      "lastVerified": "2026-12-19T08:46:02.062Z"
     },
     {
       "id": "github-startups",
@@ -147,10 +147,10 @@
         "CI/CD",
         "security"
       ],
-      "lastVerified": "2026-12-18T08:58:24.124Z",
+      "lastVerified": "2026-12-19T08:45:57.487Z",
       "verifiedAmount": "$10,000 in flexible platform credits",
-      "verifiedNotes": "GitHub for Startups offers credits to support early-stage startups using GitHub’s full platform.",
-      "eligibility": "Startups must be affiliated with a partner and have received outside funding up to Series B."
+      "verifiedNotes": "Provides $10,000 in credits for GitHub services to eligible startups for up to 12 months.",
+      "eligibility": "Startups must be affiliated with a partner and have received outside funding up to Series B or earlier."
     },
     {
       "id": "mongodb-startups",
@@ -166,9 +166,9 @@
         "Atlas",
         "AI"
       ],
-      "lastVerified": "2026-12-18T08:58:22.822Z",
-      "verifiedNotes": "MongoDB for Startups provides credits, technical guidance, and support for early to rapidly scaling startups.",
-      "eligibility": "Startups must be 7 years old or younger and at Series B or earlier."
+      "lastVerified": "2026-12-19T08:46:03.131Z",
+      "verifiedNotes": "MongoDB for Startups provides tailored support and credits across different stages of startup development.",
+      "eligibility": "Founders can apply if their startup is 7 years old or younger and Series B or earlier."
     },
     {
       "id": "posthog-startups",
@@ -185,9 +185,9 @@
         "feature flags",
         "session replay"
       ],
-      "lastVerified": "2026-12-18T08:58:25.264Z",
-      "verifiedAmount": "$50,000 in PostHog credits",
-      "verifiedNotes": "Offers $50,000 in credits, exclusive merch, and $12,000 in partner perks for eligible startups."
+      "lastVerified": "2026-12-19T08:46:00.168Z",
+      "verifiedAmount": "$50,000 in PostHog credits for 12 months",
+      "verifiedNotes": "Get $50,000 in PostHog credits plus $12,000 in partner perks to build better AI products."
     },
     {
       "id": "notion-startups",
@@ -203,10 +203,10 @@
         "wiki",
         "AI"
       ],
-      "lastVerified": "2026-12-18T08:58:26.963Z",
-      "verifiedAmount": "Up to 6 months free on the Business plan with Notion AI included",
-      "verifiedNotes": "Startups can get free access to Notion's Business plan for up to 6 months, inclusive of Notion AI.",
-      "eligibility": "Non-paying Notion customers with under 100 employees affiliated with select partners."
+      "lastVerified": "2026-12-19T08:46:01.789Z",
+      "verifiedAmount": "Up to 6 months free with Notion AI included",
+      "verifiedNotes": "Notion offers free workspace tools, including AI for startups, based on their employee count.",
+      "eligibility": "Non-paying Notion customers with under 100 employees, affiliated with select partners or valid business email."
     },
     {
       "id": "freshworks-startups",
@@ -224,7 +224,7 @@
         "sales",
         "India"
       ],
-      "lastVerified": "2026-12-18T08:58:24.784Z"
+      "lastVerified": "2026-12-19T08:46:00.940Z"
     },
     {
       "id": "zoho-startups",
