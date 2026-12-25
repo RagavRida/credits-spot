@@ -1,43 +1,6 @@
 {
-  "refreshedAt": "2026-12-24T09:37:07.520Z",
-  "errors": [
-    {
-      "id": "zoho-startups",
-      "error": "HTTP 429: {\"success\":false,\"error\":\"Rate limit exceeded. Consumed (req/min): 11, Remaining (req/min): 0. Upgrade your plan at https://www.firecrawl.dev/app/t/55819d53-2b8a-4d8d-b835-ce2b87b8dccd/settings?tab=bi"
-    },
-    {
-      "id": "miro-slack-airtable",
-      "error": "HTTP 429: {\"success\":false,\"error\":\"Rate limit exceeded. Consumed (req/min): 12, Remaining (req/min): 0. Upgrade your plan at https://www.firecrawl.dev/app/t/55819d53-2b8a-4d8d-b835-ce2b87b8dccd/settings?tab=bi"
-    },
-    {
-      "id": "hubspot-startups",
-      "error": "HTTP 429: {\"success\":false,\"error\":\"Rate limit exceeded. Consumed (req/min): 13, Remaining (req/min): 0. Upgrade your plan at https://www.firecrawl.dev/app/t/55819d53-2b8a-4d8d-b835-ce2b87b8dccd/settings?tab=bi"
-    },
-    {
-      "id": "ad-credits",
-      "error": "HTTP 429: {\"success\":false,\"error\":\"Rate limit exceeded. Consumed (req/min): 14, Remaining (req/min): 0. Upgrade your plan at https://www.firecrawl.dev/app/t/55819d53-2b8a-4d8d-b835-ce2b87b8dccd/settings?tab=bi"
-    },
-    {
-      "id": "stripe-atlas",
-      "error": "HTTP 429: {\"success\":false,\"error\":\"Rate limit exceeded. Consumed (req/min): 15, Remaining (req/min): 0. Upgrade your plan at https://www.firecrawl.dev/app/t/55819d53-2b8a-4d8d-b835-ce2b87b8dccd/settings?tab=bi"
-    },
-    {
-      "id": "razorpay-rize",
-      "error": "HTTP 429: {\"success\":false,\"error\":\"Rate limit exceeded. Consumed (req/min): 16, Remaining (req/min): 0. Upgrade your plan at https://www.firecrawl.dev/app/t/55819d53-2b8a-4d8d-b835-ce2b87b8dccd/settings?tab=bi"
-    },
-    {
-      "id": "startup-india-partnered",
-      "error": "HTTP 429: {\"success\":false,\"error\":\"Rate limit exceeded. Consumed (req/min): 17, Remaining (req/min): 0. Upgrade your plan at https://www.firecrawl.dev/app/t/55819d53-2b8a-4d8d-b835-ce2b87b8dccd/settings?tab=bi"
-    },
-    {
-      "id": "sisfs",
-      "error": "HTTP 429: {\"success\":false,\"error\":\"Rate limit exceeded. Consumed (req/min): 18, Remaining (req/min): 0. Upgrade your plan at https://www.firecrawl.dev/app/t/55819d53-2b8a-4d8d-b835-ce2b87b8dccd/settings?tab=bi"
-    },
-    {
-      "id": "awesome-startup-credits",
-      "error": "HTTP 429: {\"success\":false,\"error\":\"Rate limit exceeded. Consumed (req/min): 19, Remaining (req/min): 0. Upgrade your plan at https://www.firecrawl.dev/app/t/55819d53-2b8a-4d8d-b835-ce2b87b8dccd/settings?tab=bi"
-    }
-  ],
+  "refreshedAt": "2026-12-25T09:40:41.002Z",
+  "errors": [],
   "programs": [
     {
       "id": "aws-activate",
@@ -55,9 +18,9 @@
         "infra",
         "AI/ML"
       ],
-      "lastVerified": "2026-12-24T09:36:55.335Z",
+      "lastVerified": "2026-12-25T09:40:19.175Z",
       "verifiedAmount": "Up to $200,000 in AWS Activate Credits",
-      "verifiedNotes": "AWS Activate offers credits and support to help startups test and build their projects."
+      "verifiedNotes": "AWS Activate offers credits and expert support to help startups test and build their projects."
     },
     {
       "id": "google-cloud-startups",
@@ -75,9 +38,9 @@
         "BigQuery",
         "Firebase"
       ],
-      "lastVerified": "2026-12-24T09:37:01.937Z",
+      "lastVerified": "2026-12-25T09:40:19.029Z",
       "verifiedAmount": "Up to $350,000 in credits",
-      "verifiedNotes": "Provides cloud credits, technical support, and AI resources for early-stage startups.",
+      "verifiedNotes": "Access Google Cloud credits, AI models, and technical support to help startups build and scale their digital-native products.",
       "eligibility": "For startups with Pre-Seed to Series A funding, founded within the last 3-5 years."
     },
     {
@@ -94,10 +57,10 @@
         "GitHub",
         "OpenAI"
       ],
-      "lastVerified": "2026-12-24T09:36:57.854Z",
+      "lastVerified": "2026-12-25T09:40:19.473Z",
       "verifiedAmount": "up to $150K USD in Startup credits",
-      "verifiedNotes": "Microsoft for Startups helps founders build, test, and scale their solutions on Azure with access to credits and expert guidance.",
-      "eligibility": "Designed for early-stage startups building software products, including AI-powered applications."
+      "verifiedNotes": "Offers access to cloud resources, AI tools, and expert guidance to accelerate startup growth.",
+      "eligibility": "Early-stage startups building software products, including AI-powered applications."
     },
     {
       "id": "digitalocean-hatch",
@@ -112,10 +75,10 @@
         "DigitalOcean",
         "MVP"
       ],
-      "lastVerified": "2026-12-24T09:36:55.407Z",
-      "verifiedAmount": "$10,000 monthly limit",
-      "verifiedNotes": "DigitalOcean Startups offers credits and support to help developers build and scale AI-native startups.",
-      "eligibility": "Must have raised $10m or less, company website required."
+      "lastVerified": "2026-12-25T09:40:20.749Z",
+      "verifiedAmount": "12 months of DigitalOcean credits to easily deploy and scale your infrastructure",
+      "verifiedNotes": "DigitalOcean Startups helps developers create, launch, and scale their startups with cloud infrastructure and perks.",
+      "eligibility": "Must have raised $10m or less, have a company website, and create a DigitalOcean team account."
     },
     {
       "id": "ovhcloud",
@@ -131,7 +94,7 @@
         "EU",
         "India"
       ],
-      "lastVerified": "2026-12-24T09:36:59.871Z"
+      "lastVerified": "2026-12-25T09:40:23.857Z"
     },
     {
       "id": "github-startups",
@@ -147,10 +110,10 @@
         "CI/CD",
         "security"
       ],
-      "lastVerified": "2026-12-24T09:37:03.797Z",
+      "lastVerified": "2026-12-25T09:40:21.370Z",
       "verifiedAmount": "$10,000 in flexible platform credits",
-      "verifiedNotes": "Eligible startups receive $10,000 in GitHub credits for up to 12 months to use across the GitHub Enterprise platform.",
-      "eligibility": "Startups must be affiliated with a partner and have outside funding (up to Series B or earlier)."
+      "verifiedNotes": "Eligible startups receive $10,000 in GitHub credits to use across the full GitHub Enterprise platform for up to 12 months.",
+      "eligibility": "Must be affiliated with a GitHub for Startups partner and have received outside funding up to Series B or earlier."
     },
     {
       "id": "mongodb-startups",
@@ -166,9 +129,10 @@
         "Atlas",
         "AI"
       ],
-      "lastVerified": "2026-12-24T09:36:59.503Z",
-      "verifiedNotes": "MongoDB for Startups offers credits and technical expertise to support startups from MVP to global scale.",
-      "eligibility": "Startup must be 7 years old or younger, and Series B or earlier with a single software product."
+      "lastVerified": "2026-12-25T09:40:24.483Z",
+      "verifiedAmount": "Up to $15K in free Atlas credits",
+      "verifiedNotes": "MongoDB for Startups provides credits, support, and resources to help early-stage startups build and scale.",
+      "eligibility": "Startups must be 7 years old or younger and Series B or earlier."
     },
     {
       "id": "posthog-startups",
@@ -177,7 +141,7 @@
       "amount": "Up to $50,000",
       "description": "Product analytics, feature flags, and session replay on one platform.",
       "goodFor": "Avoiding Amplitude + LaunchDarkly + surveys stitching",
-      "eligibility": "Company must be under 2 years old and raised less than $5m in funding.",
+      "eligibility": "<2 years old and <$5m in funding.",
       "searchQuery": "PostHog startups program",
       "officialUrl": "https://posthog.com/startups",
       "tags": [
@@ -185,9 +149,9 @@
         "feature flags",
         "session replay"
       ],
-      "lastVerified": "2026-12-24T09:37:03.946Z",
+      "lastVerified": "2026-12-25T09:40:22.927Z",
       "verifiedAmount": "$50,000 in PostHog credit",
-      "verifiedNotes": "Get $50,000 in PostHog credits plus $12,000 in partner perks for building better products."
+      "verifiedNotes": "Get $50,000 in PostHog credits for 12 months plus exclusive merch and partner perks worth $12,000."
     },
     {
       "id": "notion-startups",
@@ -203,10 +167,10 @@
         "wiki",
         "AI"
       ],
-      "lastVerified": "2026-12-24T09:37:02.399Z",
-      "verifiedAmount": "Up to 6 months free on the Business plan with Notion AI included.",
-      "verifiedNotes": "Free access to Notion's Business plan for eligible startups, including AI features.",
-      "eligibility": "Non-paying Notion customers with under 100 employees and affiliated with select startup partners."
+      "lastVerified": "2026-12-25T09:40:23.179Z",
+      "verifiedAmount": "Up to 6 months free on the Business plan with Notion AI included",
+      "verifiedNotes": "Offers startups free access to Notion's Business plan and AI tools for varying durations based on eligibility.",
+      "eligibility": "Non-paying Notion customers with under 100 employees and select startup partner affiliation."
     },
     {
       "id": "freshworks-startups",
@@ -224,7 +188,7 @@
         "sales",
         "India"
       ],
-      "lastVerified": "2026-12-24T09:37:07.520Z"
+      "lastVerified": "2026-12-25T09:40:26.578Z"
     },
     {
       "id": "zoho-startups",
@@ -233,7 +197,7 @@
       "amount": "~₹2,00,000 + ₹1,00,000 promo",
       "description": "Zoho Wallet credits for the full Zoho One suite (CRM, finance, HR, more).",
       "goodFor": "All-in-one SaaS stack at very low cost",
-      "eligibility": "Via Startup India / incubators",
+      "eligibility": "Registered with an ecosystem enabler or recognized under DPIIT.",
       "searchQuery": "Zoho for Startups",
       "officialUrl": "https://www.zoho.com/startups/",
       "tags": [
@@ -241,7 +205,10 @@
         "finance",
         "HR",
         "India"
-      ]
+      ],
+      "lastVerified": "2026-12-25T09:40:24.884Z",
+      "verifiedAmount": "$2500",
+      "verifiedNotes": "Access Zoho's software solutions, including up to $2500 in credits, for startups associated with collaborators."
     },
     {
       "id": "miro-slack-airtable",
@@ -256,7 +223,8 @@
         "whiteboard",
         "chat",
         "no-code"
-      ]
+      ],
+      "lastVerified": "2026-12-25T09:40:28.501Z"
     },
     {
       "id": "hubspot-startups",
@@ -265,14 +233,17 @@
       "amount": "Up to 75% off Y1",
       "description": "CRM, Marketing, Sales, and Service in one platform with year 2 and 3 discounts.",
       "goodFor": "B2B SaaS, agencies, funnel + automation",
-      "eligibility": "Via VC/accelerator partners",
+      "eligibility": "Seed and Series A founders; over $2M raised for Series A.",
       "searchQuery": "HubSpot for Startups apply",
       "officialUrl": "https://www.hubspot.com/startups",
       "tags": [
         "CRM",
         "marketing",
         "B2B"
-      ]
+      ],
+      "lastVerified": "2026-12-25T09:40:26.549Z",
+      "verifiedAmount": "90% off Year 1, discounts on AI credits as you grow",
+      "verifiedNotes": "HubSpot for Startups offers tools, playbooks, and resources for founders to accelerate growth at Seed and Series A stages."
     },
     {
       "id": "ad-credits",
@@ -286,7 +257,8 @@
       "tags": [
         "ads",
         "paid acquisition"
-      ]
+      ],
+      "lastVerified": "2026-12-25T09:40:32.200Z"
     },
     {
       "id": "stripe-atlas",
@@ -301,7 +273,11 @@
         "payments",
         "incorporation",
         "US"
-      ]
+      ],
+      "lastVerified": "2026-12-25T09:40:28.255Z",
+      "verifiedAmount": "$200K+ in perks",
+      "verifiedNotes": "Stripe Atlas helps startups incorporate in Delaware and offers legal and financial tools to fundraise and accept payments.",
+      "eligibility": "Founders from anywhere in the world can use Atlas to form a US company in Delaware."
     },
     {
       "id": "razorpay-rize",
@@ -317,7 +293,11 @@
         "banking",
         "India",
         "community"
-      ]
+      ],
+      "lastVerified": "2026-12-25T09:40:30.496Z",
+      "verifiedAmount": "₹2 lakh",
+      "verifiedNotes": "An exclusive early-stage startup program offering seamless company incorporation and resources for founders.",
+      "eligibility": "Early-stage founders looking for incorporation services."
     },
     {
       "id": "startup-india-partnered",
@@ -333,7 +313,8 @@
         "India",
         "government",
         "DPIIT"
-      ]
+      ],
+      "lastVerified": "2026-12-25T09:40:35.073Z"
     },
     {
       "id": "sisfs",
@@ -349,7 +330,10 @@
         "grants",
         "seed",
         "incubator"
-      ]
+      ],
+      "lastVerified": "2026-12-25T09:40:30.075Z",
+      "verifiedNotes": "Provides financial assistance for proof of concept, prototype development, product trials, market entry, and commercialization.",
+      "eligibility": "Recognized startups, incorporated not more than 2 years ago, can apply."
     },
     {
       "id": "awesome-startup-credits",
@@ -364,7 +348,8 @@
         "meta",
         "directory",
         "community"
-      ]
+      ],
+      "lastVerified": "2026-12-25T09:40:41.002Z"
     }
   ]
 }
